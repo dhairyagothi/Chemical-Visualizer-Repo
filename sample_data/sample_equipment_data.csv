@@ -1,0 +1,21 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump-001,Pump,150.5,12.3,45.2
+Pump-002,Pump,175.2,14.1,48.5
+Pump-003,Pump,160.8,13.5,46.8
+Heat-Exchanger-001,Exchanger,200.0,8.5,85.3
+Heat-Exchanger-002,Exchanger,185.5,9.2,82.1
+Heat-Exchanger-003,Exchanger,195.3,8.8,88.5
+Storage-Tank-001,Tank,50.0,2.1,25.0
+Storage-Tank-002,Tank,55.5,2.3,26.5
+Storage-Tank-003,Tank,48.2,2.0,24.8
+Reactor-001,Reactor,120.0,25.5,150.2
+Reactor-002,Reactor,125.5,26.8,155.8
+Reactor-003,Reactor,118.2,24.9,148.5
+Compressor-001,Compressor,300.5,45.2,65.3
+Compressor-002,Compressor,285.8,42.5,62.1
+Compressor-003,Compressor,295.2,44.1,64.5
+Valve-001,Valve,80.0,15.5,35.2
+Valve-002,Valve,75.5,14.8,33.8
+Valve-003,Valve,82.3,16.1,36.5
+Separator-001,Separator,110.5,6.5,55.2
+Separator-002,Separator,105.2,6.2,52.8
